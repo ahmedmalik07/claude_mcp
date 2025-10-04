@@ -90,4 +90,3 @@ Get-Content .\demo_output.txt -Raw
 ```
 
 The `demo.ps1` script starts the FastAPI server, registers the server alias `local`, lists tools and calls `echo` and `sum`. It stops the server when finished.
-

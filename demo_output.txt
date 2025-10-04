@@ -1,0 +1,29 @@
+Demo run at: 2025-10-04T11:38:57.7287353+05:00
+Registered local -> http://127.0.0.1:8000
+local: http://127.0.0.1:8000
+{
+  "tools": [
+    {
+      "name": "echo",
+      "description": "Echo back the provided payload",
+      "inputs": {
+        "text": "string"
+      }
+    },
+    {
+      "name": "sum",
+      "description": "Sum a list of numbers",
+      "inputs": {
+        "numbers": "list[float]"
+      }
+    }
+  ]
+}
+{
+  "result": {
+    "text": "hello from demo script"
+  }
+}
+{
+  "result": 6.5
+}
